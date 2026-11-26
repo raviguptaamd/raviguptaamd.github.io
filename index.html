@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ravi Gupta</title>
+  <meta name="description" content="Ravi Gupta — AI inference at scale and high-performance computing. Senior Member of Technical Staff at AMD. Publications, talks, and work history.">
+  <link rel="canonical" href="https://raviguptaamd.github.io/">
+  <meta name="author" content="Ravi Gupta">
+  <meta name="keywords" content="Ravi Gupta, AMD, LLM inference, disaggregated serving, mixture of experts, MXFP4, diffusion language models, NPU, vLLM">
+
+  <!-- Machine-readable discovery -->
+  <link rel="alternate" type="application/x-bibtex" href="https://raviguptaamd.github.io/publications.bib" title="Publications (BibTeX)">
+  <link rel="alternate" type="application/json" href="https://raviguptaamd.github.io/publications.json" title="Publications (JSON)">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Ravi Gupta">
+  <meta property="og:description" content="AI inference at scale and high-performance computing. Publications, talks, and work history.">
+  <meta property="og:url" content="https://raviguptaamd.github.io/">
+  <meta property="profile:first_name" content="Ravi">
+  <meta property="profile:last_name" content="Gupta">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ravi Gupta",
+    "email": "ravigupta1989@gmail.com",
+    "jobTitle": "Senior Member of Technical Staff, AI Models Research",
+    "affiliation": { "@type": "Organization", "name": "Advanced Micro Devices" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Portland", "addressRegion": "OR", "addressCountry": "US" },
+    "url": "https://raviguptaamd.github.io/",
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Purdue University" },
+      { "@type": "CollegeOrUniversity", "name": "Manipal Institute of Technology" }
+    ],
+    "identifier": { "@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0003-9926-9930" },
+    "sameAs": [
+      "https://orcid.org/0009-0003-9926-9930",
+      "https://scholar.google.com/citations?user=OEZGY4QAAAAJ",
+      "https://www.linkedin.com/in/ravi-g-a717b157",
+      "https://github.com/raviguptaamd",
+      "https://rocm.blogs.amd.com/authors/ravi-gupta.html",
+      "https://sessionize.com/ravi-gupta"
+    ]
+  }
+  </script>
+
+  <style>
+    :root { color-scheme: light; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: #1a1a1a;
+      background: #fff;
+      max-width: 760px;
+      margin: 40px auto 80px;
+      padding: 0 20px;
+      line-height: 1.55;
+    }
+    h1 { margin-bottom: 0; font-size: 1.8rem; }
+    .tagline { margin-top: 4px; }
+    h2 { font-size: 1.15rem; border-bottom: 1px solid #ddd; padding-bottom: 4px; margin-top: 2.2rem; }
+    h3 { font-size: 1rem; margin-bottom: 0.2rem; }
+    a { color: #0b5cad; }
+    .muted { color: #555; }
+    .links a { white-space: nowrap; }
+    ul { padding-left: 1.2rem; }
+    li { margin-bottom: 0.85rem; }
+    .role { margin-bottom: 1.4rem; }
+    .role p { margin: 0.25rem 0; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ravi Gupta</h1>
+    <p class="tagline">AI inference at scale and high-performance computing</p>
+    <p class="muted">Senior Member of Technical Staff, AI Models Research, AMD · Portland, Oregon</p>
+    <p class="links">
+      <a href="mailto:ravigupta1989@gmail.com">ravigupta1989@gmail.com</a> ·
+      <a href="https://orcid.org/0009-0003-9926-9930">ORCID</a> ·
+      <a href="https://scholar.google.com/citations?user=OEZGY4QAAAAJ&amp;hl=en">Google Scholar</a> ·
+      <a href="https://www.linkedin.com/in/ravi-g-a717b157">LinkedIn</a> ·
+      <a href="https://github.com/raviguptaamd">GitHub</a> ·
+      <a href="https://rocm.blogs.amd.com/authors/ravi-gupta.html">AMD ROCm Blogs</a> ·
+      <a href="https://sessionize.com/ravi-gupta">Sessionize</a>
+    </p>
+  </header>
+
+  <section id="cite">
+    <h2>Cite or export</h2>
+    <p>
+      <a href="publications.bib">BibTeX of all publications</a> ·
+      <a href="publications.json">JSON list</a> ·
+      <a href="llms.txt">llms.txt summary</a>
+    </p>
+    <p class="muted">To cite this page, use: Gupta, Ravi. &ldquo;Ravi Gupta &mdash; AI inference at scale and HPC.&rdquo; raviguptaamd.github.io.</p>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I design methods for serving large AI models at scale. My work covers disaggregated LLM inference, wide expert parallelism for mixture-of-experts models, serving 4-bit (MXFP4) models on GPUs without native 4-bit support, and energy-efficient inference on NPUs. Before AMD I worked on deep learning at exascale on Aurora at Argonne, and earlier on GPU performance tuning with Lawrence Livermore National Laboratory.</p>
+    <p>IEEE Senior Member. Program committee member for ICPP 2026 and IPDPS 2026 (HPAI4S), with 32 manuscript reviews across 10 venues in 2025–2026.</p>
+  </section>
+
+  <section id="selected">
+    <h2>Selected work</h2>
+    <ul>
+      <li>
+        <strong>Scaling GLM-5.1-FP8 to 64 MI300X GPUs.</strong>
+        Prefill–decode disaggregation and wide expert parallelism, with a KV-capacity model for long context.
+        AMD ROCm Blogs, August 2026.
+        <a href="https://rocm.blogs.amd.com/software-tools-optimization/di-glm-wideep/README.html">article</a>
+      </li>
+      <li>
+        <strong>Serving Kimi-K3 MXFP4 wide-EP disaggregated on MI300X and MI325X.</strong>
+        MXFP4 serving on an architecture without a native MXFP4 instruction, with a decode-side capacity model.
+        AMD ROCm Blogs, October 2026.
+        <a href="https://rocm.blogs.amd.com/software-tools-optimization/di-kimi-k3-mxfp4/README.html">article</a>
+      </li>
+      <li>
+        <strong>FP4 without FP4: serving GLM-5.3-Flash in 4 bits at FP8 speed.</strong>
+        Exact conversion of MXFP4 expert matrices onto native FP8 instructions.
+        Code in <a href="https://github.com/ROCm/MAD/pull/288">ROCm/MAD PR #288</a>.
+      </li>
+      <li>
+        <strong>Where Should a Diffusion LLM Run? Energy-Efficient Masked Diffusion on an NPU.</strong>
+        R. Gupta, S. Patel, R. T. Madduri. IEEE IPCCC 2026.
+      </li>
+      <li>
+        <strong>Snowpack: Efficient Parameter Choice for GPU Kernels via Static Analysis and Statistical Prediction.</strong>
+        R. Singh, P. Wood, R. Gupta, S. Bagchi, I. Laguna. ScalA 2017.
+        <a href="https://doi.org/10.1145/3148226.3148235">doi</a>
+      </li>
+    </ul>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+
+    <h3>Peer-reviewed papers</h3>
+    <ul>
+      <li>R. Gupta, S. Patel, R. T. Madduri. “Where Should a Diffusion LLM Run? Energy-Efficient Masked Diffusion on an NPU.” <em>IEEE IPCCC 2026</em>.</li>
+      <li>R. Gupta. “ViSched: Reinforcement Learning-Based Scheduling for Vision-Language Model Inference on a Heterogeneous GPU Cluster.” <em>IEEE IPDPS Workshops 2026</em>.</li>
+      <li>R. Gupta, M. K. Raunak, Y. Akhtar. “AdaptBio: Drift-Aware On-Device Learning for Invasive Species Acoustic Monitoring.” <em>IEEE AIIoT 2026</em>, pp. 396–402.</li>
+      <li>R. Gupta, S. Shabista. “BLADE: Bandit-Guided Diffusion Model Inference for Industrial IoT.” <em>IEEE AIIoT 2026</em>, pp. 403–408.</li>
+      <li>R. Gupta, S. Shabista. “The Generative Capacity Erosion Hypothesis: Does Generative AI Assistance Degrade Human Ideation Capacity?” <em>Proceedings of the AAAI Symposium Series</em>, vol. 8, no. 1, pp. 666–673, 2026.</li>
+      <li>S. Shabista, R. Gupta. “H-AGO: Human-Centric Agentic Governance with Creative Capacity Preservation.” <em>Proceedings of the AAAI Symposium Series</em>, vol. 8, no. 1, pp. 745–748, 2026.</li>
+      <li>R. Gupta, N. Singh, R. Kakarlapudi, P. Chinapla. “FedSpikeViT: Energy-Adaptive Federated Learning Framework for Spiking Vision Transformers with Dynamic Drift Detection in Solar-Harvested Edge Networks.” <em>IEEE CCWC 2026</em>.</li>
+      <li>R. Gupta, V. Sanghavi, S. Shabista. “TinyFusion-NAS: Hardware-Aware Neural Architecture Search with Lightweight Attention for Multimodal Sensor Fusion.” <em>IEEE CCNC 2026</em>.</li>
+      <li>A. Hegde, A. Kumble, R. Gupta. “Parallelism Strategies and Concurrency Effects for Mixture-of-Experts Inference on GPU Systems.” <em>IEEE SIEDS 2026</em>.</li>
+      <li>S. Kalyanaraman, R. Gupta, A. S. Joshi, K. S. Joshi, J. Suryawanshi, V. Jadhav. “Designing Retrieval Systems for LLMs: A Controlled Comparison of Chunk-Based and File-Centric Methods.” <em>IEEE SIEDS 2026</em>.</li>
+      <li>V. Kumar, Y. Akhtar, R. Gupta. “Machine Learning-Based Flaky Test Detection and Suppression for UVM Verification Regressions.” <em>IEEE WMED 2026</em>, pp. 14–20.</li>
+      <li>R. Gupta, S. Patel, N. Singh, R. Kakarlapudi. “DiTRoute: Diffusion-Guided Adaptive Token Routing for Distributed Video-LLM Inference on Heterogeneous Streaming Edges.” <em>GenAI4SM Workshop 2026</em>.</li>
+      <li>R. Gupta, N. Singh, R. Kakarlapudi, S. Patel. “LARIS: LLM-Agent Reinforced Intervention System for Misinformation Containment on Dynamic Social Graphs.” <em>WEB&amp;GRAPH Workshop at ACM WSDM 2026</em>.</li>
+      <li>R. Gupta, N. Singh, R. Kakarlapudi, P. Chinapla. “GoT-TrustIoT: Graph-of-Thought Reasoning for Explainable Trust Propagation in Dynamic IoT Networks.” <em>WEB&amp;GRAPH Workshop at ACM WSDM 2026</em>.</li>
+      <li>R. Gupta, S. Haider. “BitRL-Light: 1-Bit LLM Agents with Deep Reinforcement Learning for Energy-Efficient Smart Home Lighting Optimization.” <em>IEEE IPCCC 2025</em>.</li>
+      <li>R. Gupta, G. Bhatia. “Agentic Educational Content Generation for African Languages on Edge Devices.” <em>IEEE GHTC 2025</em>, pp. 191–192.</li>
+      <li>R. Gupta, S. Haider, R. P. Singh. “CarbConscious: Carbon-Aware Scheduling for Sustainable Large Language Model Operations.” <em>Pre-ICIS SIGGreen Workshop 2025</em>. <a href="https://aisel.aisnet.org/sprouts_proceedings_siggreen_2025/1/">AIS eLibrary</a></li>
+      <li>R. Singh, P. Wood, R. Gupta, S. Bagchi, I. Laguna. “Snowpack: Efficient Parameter Choice for GPU Kernels via Static Analysis and Statistical Prediction.” <em>ScalA 2017</em>. <a href="https://doi.org/10.1145/3148226.3148235">doi:10.1145/3148226.3148235</a></li>
+    </ul>
+
+    <h3>Juried posters</h3>
+    <ul>
+      <li>R. Gupta, R. T. Madduri, S. Patel. “MoRI + vLLM: Wide Expert Parallelism and RDMA KV-Cache Transfer for Disaggregated MoE Serving on AMD.” <em>PyTorch Conference North America 2026</em>.</li>
+      <li>R. Gupta, R. T. Madduri, S. Patel. “Efficient Inference of Masked Diffusion Language Models on AMD XDNA2 NPU.” <em>PyTorch Conference North America 2026</em>.</li>
+      <li>R. Gupta et al. “TrustFL: Byzantine-Resilient Federated Learning via Adaptive Trust Aggregation for Resource-Constrained IoT.” <em>IEEE IISWC 2025</em>.</li>
+      <li>R. Gupta, I. Laguna, D. Ahn, T. Gamblin, S. Bagchi, F. Lin. “STATuner: Efficient Tuning of CUDA Kernels Parameters.” <em>SC15</em>, 2015.</li>
+    </ul>
+
+    <h3>Thesis</h3>
+    <ul>
+      <li>R. Gupta. “Digital Signal Processors as HPC Accelerators and Performance Tuning on GPUs via Static Analysis and Machine Learning.” M.S. thesis, Purdue University, 2016. <a href="https://docs.lib.purdue.edu/dissertations/AAI10181534">Purdue e-Pubs</a></li>
+    </ul>
+
+    <h3>Technical articles</h3>
+    <ul>
+      <li>R. Gupta, S. Patel, C. Lolla, A. Mathews, O. Gunawardana, V. Cave, M. Ali, J. Tseng, M. Deopujari, P. Sun, E. Barsoum. “DI Series: Scaling GLM-5.1-FP8 to 64 MI300X GPUs.” <em>AMD ROCm Blogs</em>, August 21, 2026. <a href="https://rocm.blogs.amd.com/software-tools-optimization/di-glm-wideep/README.html">article</a></li>
+      <li>R. Gupta, M. Ali, D. Lehr, B. Barakat, M. Hartikainen, N. Holmberg, V. Appia, A. Mittal, O. Gunawardana, A. Mathews, P. Sun, E. Barsoum. “DI Series: Serving Kimi-K3 MXFP4 Wide-EP Disaggregated on AMD Instinct MI300X and MI325X.” <em>AMD ROCm Blogs</em>, October 8, 2026. <a href="https://rocm.blogs.amd.com/software-tools-optimization/di-kimi-k3-mxfp4/README.html">article</a></li>
+      <li>R. Gupta et al. “DI Series: FP4 Without FP4: Serving a 4-bit GLM-5.3-Flash on MI300 at FP8 Speed.” Code: <a href="https://github.com/ROCm/MAD/pull/288">ROCm/MAD PR #288</a>.</li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <h2>Work history</h2>
+
+    <div class="role">
+      <h3>Senior Member of Technical Staff, AI Models Research</h3>
+      <p>Advanced Micro Devices · Portland, Oregon · April 2025 – present</p>
+      <p>Open research on serving large models across GPU clusters and edge NPUs: disaggregated prefill–decode, wide expert parallelism, MXFP4 on GPUs without native 4-bit instructions, and masked diffusion language models on the AMD XDNA2 NPU.</p>
+    </div>
+
+    <div class="role">
+      <h3>AI Frameworks Engineer, AI and Deep Learning Performance</h3>
+      <p>Intel Corporation · Hillsboro, Oregon · April 2022 – April 2025</p>
+      <p>Led a team studying deep-learning scale-out on Aurora at Argonne National Laboratory. Characterized ResNet-50 on 1,026 GPUs, moved Intel-optimized Horovod into oneAPI AI Tools, and built LKG+, an early-validation method for AI software stacks.</p>
+    </div>
+
+    <div class="role">
+      <h3>System Software Engineer, Frameworks</h3>
+      <p>Intel Federal · Hillsboro, Oregon · November 2019 – March 2022</p>
+      <p>Brought distributed deep learning onto Intel’s Data Center GPU Max ahead of Aurora’s deployment, and did pre-silicon software co-design for a custom accelerator.</p>
+    </div>
+
+    <div class="role">
+      <h3>HPC and Cloud Solutions Engineer</h3>
+      <p>Intel Corporation · Hillsboro, Oregon · September 2016 – November 2019</p>
+      <p>NVMe-over-Fabrics disaggregated storage, a cloud-native analytics platform on Kubernetes and Ceph, and HPC performance studies on MPI/InfiniBand clusters.</p>
+    </div>
+
+    <div class="role">
+      <h3>Graduate Research Assistant</h3>
+      <p>Purdue University and Lawrence Livermore National Laboratory · January 2015 – August 2016</p>
+      <p>Master’s research with Prof. Saurabh Bagchi and Dr. Ignacio Laguna. Originated STATuner, which predicts CUDA kernel launch parameters from static features, later extended as Snowpack.</p>
+    </div>
+
+    <div class="role">
+      <h3>Software Integration and Verification Engineer</h3>
+      <p>Schneider Electric R&amp;D · Bangalore · August 2012 – July 2014</p>
+      <p>Verification of an embedded Linux communication stack.</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p><strong>M.S., Computer Engineering</strong>, Purdue University, 2014–2016. Thesis track. Research funded through Lawrence Livermore National Laboratory.</p>
+    <p><strong>B.E., Electrical and Electronics Engineering</strong>, Manipal Institute of Technology, 2008–2012. Valedictorian.</p>
+  </section>
+
+  <section id="service">
+    <h2>Service</h2>
+    <p>Program committee: ICPP 2026, IPDPS 2026 HPAI4S, IEEE ISoPE 2026, WEB&amp;GRAPH at ACM WSDM 2026, IEEE IPCCC 2026 Workshop on Emerging Technologies toward Intelligent Systems, IEEE WMED 2026, GenAI4SM 2026.</p>
+    <p>Reviewer: IEEE AIIoT 2026, ANNSIM 2026, IEEE SoutheastCon 2026.</p>
+  </section>
+
+  <section id="awards">
+    <h2>Awards</h2>
+    <ul>
+      <li>AMD Executive Spotlight Award, 2026.</li>
+      <li>Intel Division Recognition Award, Technology and Innovation, 2025.</li>
+      <li>Intel Impact Award, 2024.</li>
+      <li>Intel Division Recognition Award, 2018.</li>
+      <li>Lawrence Livermore National Laboratory research grant, 2015.</li>
+    </ul>
+  </section>
+
+</body>
+</html>

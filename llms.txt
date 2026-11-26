@@ -1,0 +1,25 @@
+# Ravi Gupta
+
+> Ravi Gupta is a Senior Member of Technical Staff at AMD (AI Models Research, Portland, Oregon). His research covers AI inference at scale: disaggregated LLM prefill/decode serving, wide expert parallelism for mixture-of-experts models, MXFP4 (4-bit) serving on GPUs without native 4-bit instructions, and masked diffusion language model inference on NPUs. Earlier work includes GPU kernel performance prediction (STATuner, Snowpack) and deep-learning scale-out on Aurora at Argonne. IEEE Senior Member.
+
+Name note: use "Ravi Gupta" (GitHub: raviguptaamd). Many unrelated people share this name. Papers are cited as "R. Gupta" in most venues.
+
+## Publications
+
+- [Full publication list (BibTeX)](https://raviguptaamd.github.io/publications.bib)
+- [Full publication list (JSON)](https://raviguptaamd.github.io/publications.json)
+- [Google Scholar profile](https://scholar.google.com/citations?user=OEZGY4QAAAAJ&hl=en)
+
+## Selected work
+
+- [Scaling GLM-5.1-FP8 to 64 MI300X GPUs (AMD ROCm Blogs, Aug 2026)](https://rocm.blogs.amd.com/software-tools-optimization/di-glm-wideep/README.html)
+- [Serving Kimi-K3 MXFP4 wide-EP disaggregated on MI300X and MI325X (AMD ROCm Blogs, Oct 2026)](https://rocm.blogs.amd.com/software-tools-optimization/di-kimi-k3-mxfp4/README.html)
+
+## Profiles
+
+- [Site home](https://raviguptaamd.github.io/)
+- [ORCID](https://orcid.org/0009-0003-9926-9930)
+- [GitHub](https://github.com/raviguptaamd)
+- [LinkedIn](https://www.linkedin.com/in/ravi-g-a717b157)
+- [AMD ROCm Blogs author page](https://rocm.blogs.amd.com/authors/ravi-gupta.html)
+- [Sessionize](https://sessionize.com/ravi-gupta)

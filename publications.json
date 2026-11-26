@@ -1,0 +1,341 @@
+{
+  "author": "Ravi Gupta",
+  "author_profiles": {
+    "orcid": "https://orcid.org/0009-0003-9926-9930",
+    "google_scholar": "https://scholar.google.com/citations?user=OEZGY4QAAAAJ",
+    "github": "https://github.com/raviguptaamd",
+    "linkedin": "https://www.linkedin.com/in/ravi-g-a717b157"
+  },
+  "publications": [
+    {
+      "title": "Where Should a Diffusion LLM Run? Energy-Efficient Masked Diffusion on an NPU",
+      "authors": [
+        "Gupta, R.",
+        "Patel, S.",
+        "Madduri, R. T."
+      ],
+      "year": 2026,
+      "venue": "IEEE IPCCC 2026",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "gupta2026ipccc_diffusion",
+      "note": "full paper, acceptance rate ~23.9%"
+    },
+    {
+      "title": "ViSched: Reinforcement Learning-Based Scheduling for Vision-Language Model Inference on a Heterogeneous GPU Cluster",
+      "authors": [
+        "Gupta, R."
+      ],
+      "year": 2026,
+      "venue": "IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW) 2026",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "gupta2026visched"
+    },
+    {
+      "title": "AdaptBio: Drift-Aware On-Device Learning for Invasive Species Acoustic Monitoring",
+      "authors": [
+        "Gupta, R.",
+        "Raunak, M. K.",
+        "Akhtar, Y."
+      ],
+      "year": 2026,
+      "venue": "IEEE World AI IoT Congress (AIIoT) 2026",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "gupta2026adaptbio",
+      "pages": "396--402"
+    },
+    {
+      "title": "BLADE: Bandit-Guided Diffusion Model Inference for Industrial IoT",
+      "authors": [
+        "Gupta, R.",
+        "Shabista, S."
+      ],
+      "year": 2026,
+      "venue": "IEEE World AI IoT Congress (AIIoT) 2026",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "gupta2026blade",
+      "pages": "403--408"
+    },
+    {
+      "title": "The Generative Capacity Erosion Hypothesis: Does Generative AI Assistance Degrade Human Ideation Capacity?",
+      "authors": [
+        "Gupta, R.",
+        "Shabista, S."
+      ],
+      "year": 2026,
+      "venue": "Proceedings of the AAAI Symposium Series",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "gupta2026erosion",
+      "pages": "666--673"
+    },
+    {
+      "title": "H-AGO: Human-Centric Agentic Governance with Creative Capacity Preservation",
+      "authors": [
+        "Shabista, S.",
+        "Gupta, R."
+      ],
+      "year": 2026,
+      "venue": "Proceedings of the AAAI Symposium Series",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "shabista2026hago",
+      "pages": "745--748"
+    },
+    {
+      "title": "FedSpikeViT: Energy-Adaptive Federated Learning Framework for Spiking Vision Transformers with Dynamic Drift Detection in Solar-Harvested Edge Networks",
+      "authors": [
+        "Gupta, R.",
+        "Singh, N.",
+        "Kakarlapudi, R.",
+        "Chinapla, P."
+      ],
+      "year": 2026,
+      "venue": "IEEE 16th Annual Computing and Communication Workshop and Conference (CCWC) 2026",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "gupta2026fedspikevit"
+    },
+    {
+      "title": "TinyFusion-NAS: Hardware-Aware Neural Architecture Search with Lightweight Attention for Multimodal Sensor Fusion",
+      "authors": [
+        "Gupta, R.",
+        "Sanghavi, V.",
+        "Shabista, S."
+      ],
+      "year": 2026,
+      "venue": "IEEE 23rd Consumer Communications & Networking Conference (CCNC) 2026",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "gupta2026tinyfusion"
+    },
+    {
+      "title": "Parallelism Strategies and Concurrency Effects for Mixture-of-Experts Inference on GPU Systems",
+      "authors": [
+        "Hegde, A.",
+        "Kumble, A.",
+        "Gupta, R."
+      ],
+      "year": 2026,
+      "venue": "IEEE Systems and Information Engineering Design Symposium (SIEDS) 2026",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "hegde2026parallelism"
+    },
+    {
+      "title": "Designing Retrieval Systems for LLMs: A Controlled Comparison of Chunk-Based and File-Centric Methods",
+      "authors": [
+        "Kalyanaraman, S.",
+        "Gupta, R.",
+        "Joshi, A. S.",
+        "Joshi, K. S.",
+        "Suryawanshi, J.",
+        "Jadhav, V."
+      ],
+      "year": 2026,
+      "venue": "IEEE SIEDS 2026",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "kalyanaraman2026retrieval"
+    },
+    {
+      "title": "Machine Learning-Based Flaky Test Detection and Suppression for UVM Verification Regressions",
+      "authors": [
+        "Kumar, V.",
+        "Akhtar, Y.",
+        "Gupta, R."
+      ],
+      "year": 2026,
+      "venue": "IEEE Workshop on Microelectronics and Electron Devices (WMED) 2026",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "kumar2026flaky",
+      "pages": "14--20"
+    },
+    {
+      "title": "DiTRoute: Diffusion-Guided Adaptive Token Routing for Distributed Video-LLM Inference on Heterogeneous Streaming Edges",
+      "authors": [
+        "Gupta, R.",
+        "Patel, S.",
+        "Singh, N.",
+        "Kakarlapudi, R."
+      ],
+      "year": 2026,
+      "venue": "GenAI4SM Workshop 2026",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "gupta2026ditroute"
+    },
+    {
+      "title": "LARIS: LLM-Agent Reinforced Intervention System for Misinformation Containment on Dynamic Social Graphs",
+      "authors": [
+        "Gupta, R.",
+        "Singh, N.",
+        "Kakarlapudi, R.",
+        "Patel, S."
+      ],
+      "year": 2026,
+      "venue": "WEB&GRAPH Workshop at ACM WSDM 2026",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "gupta2026laris"
+    },
+    {
+      "title": "GoT-TrustIoT: Graph-of-Thought Reasoning for Explainable Trust Propagation in Dynamic IoT Networks",
+      "authors": [
+        "Gupta, R.",
+        "Singh, N.",
+        "Kakarlapudi, R.",
+        "Chinapla, P."
+      ],
+      "year": 2026,
+      "venue": "WEB&GRAPH Workshop at ACM WSDM 2026",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "gupta2026gotrust"
+    },
+    {
+      "title": "BitRL-Light: 1-Bit LLM Agents with Deep Reinforcement Learning for Energy-Efficient Smart Home Lighting Optimization",
+      "authors": [
+        "Gupta, R.",
+        "Haider, S."
+      ],
+      "year": 2025,
+      "venue": "IEEE IPCCC 2025",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "gupta2025bitrl"
+    },
+    {
+      "title": "Agentic Educational Content Generation for African Languages on Edge Devices",
+      "authors": [
+        "Gupta, R.",
+        "Bhatia, G."
+      ],
+      "year": 2025,
+      "venue": "IEEE Global Humanitarian Technology Conference (GHTC) 2025",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "gupta2025ghtc",
+      "pages": "191--192"
+    },
+    {
+      "title": "CarbConscious: Carbon-Aware Scheduling for Sustainable Large Language Model Operations",
+      "authors": [
+        "Gupta, R.",
+        "Haider, S.",
+        "Singh, R. P."
+      ],
+      "year": 2025,
+      "venue": "Pre-ICIS SIGGreen Workshop Proceedings 2025, Association for Information Systems",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "gupta2025carbconscious",
+      "url": "https://aisel.aisnet.org/sprouts_proceedings_siggreen_2025/1/"
+    },
+    {
+      "title": "Snowpack: Efficient Parameter Choice for GPU Kernels via Static Analysis and Statistical Prediction",
+      "authors": [
+        "Singh, R.",
+        "Wood, P.",
+        "Gupta, R.",
+        "Bagchi, S.",
+        "Laguna, I."
+      ],
+      "year": 2017,
+      "venue": "ScalA'17 Workshop at SC17, ACM",
+      "type": "Peer-reviewed paper",
+      "bibtex_key": "singh2017snowpack",
+      "doi": "https://doi.org/10.1145/3148226.3148235"
+    },
+    {
+      "title": "MoRI + vLLM: Wide Expert Parallelism and RDMA KV-Cache Transfer for Disaggregated MoE Serving on AMD",
+      "authors": [
+        "Gupta, R.",
+        "Madduri, R. T.",
+        "Patel, S."
+      ],
+      "year": 2026,
+      "venue": "PyTorch Conference North America 2026",
+      "type": "Juried poster",
+      "bibtex_key": "gupta2026mori_poster"
+    },
+    {
+      "title": "Efficient Inference of Masked Diffusion Language Models on AMD XDNA2 NPU",
+      "authors": [
+        "Gupta, R.",
+        "Madduri, R. T.",
+        "Patel, S."
+      ],
+      "year": 2026,
+      "venue": "PyTorch Conference North America 2026",
+      "type": "Juried poster",
+      "bibtex_key": "gupta2026xdna_poster"
+    },
+    {
+      "title": "TrustFL: Byzantine-Resilient Federated Learning via Adaptive Trust Aggregation for Resource-Constrained IoT",
+      "authors": [
+        "Gupta, R. and others"
+      ],
+      "year": 2025,
+      "venue": "IEEE IISWC 2025",
+      "type": "Juried poster",
+      "bibtex_key": "gupta2025trustfl_poster"
+    },
+    {
+      "title": "STATuner: Efficient Tuning of CUDA Kernels Parameters",
+      "authors": [
+        "Gupta, R.",
+        "Laguna, I.",
+        "Ahn, D.",
+        "Gamblin, T.",
+        "Bagchi, S.",
+        "Lin, F."
+      ],
+      "year": 2015,
+      "venue": "SC15",
+      "type": "Juried poster",
+      "bibtex_key": "gupta2015statuner_poster"
+    },
+    {
+      "title": "Digital Signal Processors as HPC Accelerators and Performance Tuning on GPUs via Static Analysis and Machine Learning",
+      "authors": [
+        "Gupta, R."
+      ],
+      "year": 2016,
+      "venue": "M.S. thesis, Purdue University",
+      "type": "Thesis",
+      "bibtex_key": "gupta2016thesis",
+      "url": "https://docs.lib.purdue.edu/dissertations/AAI10181534"
+    },
+    {
+      "title": "DI Series: Scaling GLM-5.1-FP8 to 64 MI300X GPUs",
+      "authors": [
+        "Gupta, R.",
+        "Patel, S.",
+        "Lolla, C.",
+        "Mathews, A.",
+        "Gunawardana, O.",
+        "Cave, V.",
+        "Ali, M.",
+        "Tseng, J.",
+        "Deopujari, M.",
+        "Sun, P.",
+        "Barsoum, E."
+      ],
+      "year": 2026,
+      "venue": "AMD ROCm Blogs",
+      "type": "Technical article",
+      "bibtex_key": "gupta2026di_glm",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/di-glm-wideep/README.html"
+    },
+    {
+      "title": "DI Series: Serving Kimi-K3 MXFP4 Wide-EP Disaggregated on AMD Instinct MI300X and MI325X",
+      "authors": [
+        "Gupta, R.",
+        "Ali, M.",
+        "Lehr, D.",
+        "Barakat, B.",
+        "Hartikainen, M.",
+        "Holmberg, N.",
+        "Appia, V.",
+        "Mittal, A.",
+        "Gunawardana, O.",
+        "Mathews, A.",
+        "Sun, P.",
+        "Barsoum, E."
+      ],
+      "year": 2026,
+      "venue": "AMD ROCm Blogs",
+      "type": "Technical article",
+      "bibtex_key": "gupta2026di_kimi",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/di-kimi-k3-mxfp4/README.html"
+    }
+  ]
+}
