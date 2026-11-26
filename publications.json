@@ -8,19 +8,6 @@
   },
   "publications": [
     {
-      "title": "Where Should a Diffusion LLM Run? Energy-Efficient Masked Diffusion on an NPU",
-      "authors": [
-        "Gupta, R.",
-        "Patel, S.",
-        "Madduri, R. T."
-      ],
-      "year": 2026,
-      "venue": "IEEE IPCCC 2026",
-      "type": "Peer-reviewed paper",
-      "bibtex_key": "gupta2026ipccc_diffusion",
-      "note": "full paper, acceptance rate ~23.9%"
-    },
-    {
       "title": "ViSched: Reinforcement Learning-Based Scheduling for Vision-Language Model Inference on a Heterogeneous GPU Cluster",
       "authors": [
         "Gupta, R."
@@ -143,45 +130,6 @@
       "type": "Peer-reviewed paper",
       "bibtex_key": "kumar2026flaky",
       "pages": "14--20"
-    },
-    {
-      "title": "DiTRoute: Diffusion-Guided Adaptive Token Routing for Distributed Video-LLM Inference on Heterogeneous Streaming Edges",
-      "authors": [
-        "Gupta, R.",
-        "Patel, S.",
-        "Singh, N.",
-        "Kakarlapudi, R."
-      ],
-      "year": 2026,
-      "venue": "GenAI4SM Workshop 2026",
-      "type": "Peer-reviewed paper",
-      "bibtex_key": "gupta2026ditroute"
-    },
-    {
-      "title": "LARIS: LLM-Agent Reinforced Intervention System for Misinformation Containment on Dynamic Social Graphs",
-      "authors": [
-        "Gupta, R.",
-        "Singh, N.",
-        "Kakarlapudi, R.",
-        "Patel, S."
-      ],
-      "year": 2026,
-      "venue": "WEB&GRAPH Workshop at ACM WSDM 2026",
-      "type": "Peer-reviewed paper",
-      "bibtex_key": "gupta2026laris"
-    },
-    {
-      "title": "GoT-TrustIoT: Graph-of-Thought Reasoning for Explainable Trust Propagation in Dynamic IoT Networks",
-      "authors": [
-        "Gupta, R.",
-        "Singh, N.",
-        "Kakarlapudi, R.",
-        "Chinapla, P."
-      ],
-      "year": 2026,
-      "venue": "WEB&GRAPH Workshop at ACM WSDM 2026",
-      "type": "Peer-reviewed paper",
-      "bibtex_key": "gupta2026gotrust"
     },
     {
       "title": "BitRL-Light: 1-Bit LLM Agents with Deep Reinforcement Learning for Energy-Efficient Smart Home Lighting Optimization",
