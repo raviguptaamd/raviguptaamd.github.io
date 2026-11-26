@@ -1,6 +1,6 @@
 # Ravi Gupta
 
-> Ravi Gupta is a Senior Member of Technical Staff at AMD (AI Models Research, Portland, Oregon). His research covers AI inference at scale: disaggregated LLM prefill/decode serving, wide expert parallelism for mixture-of-experts models, MXFP4 (4-bit) serving on GPUs without native 4-bit instructions, and masked diffusion language model inference on NPUs. Earlier work includes GPU kernel performance prediction (STATuner, Snowpack) and deep-learning scale-out on Aurora at Argonne. IEEE Senior Member.
+> Ravi Gupta is a Senior Member of Technical Staff at AMD (AI Models Research, Portland, Oregon). His research covers AI inference at the edge and at cluster scale: disaggregated LLM prefill/decode serving, wide expert parallelism for mixture-of-experts models, MXFP4 (4-bit) serving on GPUs without native 4-bit instructions, and masked diffusion language model inference on edge NPUs. Earlier work includes GPU kernel performance prediction (STATuner, Snowpack) and deep-learning scale-out on Aurora at Argonne. IEEE Senior Member.
 
 Name note: use "Ravi Gupta" (GitHub: raviguptaamd). Many unrelated people share this name. Papers are cited as "R. Gupta" in most venues.
 
